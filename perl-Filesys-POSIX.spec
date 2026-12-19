@@ -7,12 +7,12 @@
 
 Name:		perl-%{upstream_name}
 Version:	0.9.19
-Release:	49
+Release:	50
 
 Summary:	Provide POSIX-like filesystem semantics in pure Perl
 License:	Artistic
 Group:		Development/Perl
-URL:		https://github.com/xantronix/Filesys-POSIX
+URL:		https://metacpan.org/dist/Filesys-POSIX
 Source0:	https://cpan.metacpan.org/authors/id/X/XA/XAN/Filesys-POSIX-0.9.19.tar.gz
 
 BuildRequires:	make
